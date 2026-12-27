@@ -174,6 +174,12 @@ body.app{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
  .app .hero{min-height:100vh;padding-bottom:20px}
 }
 @media(prefers-reduced-motion:reduce){.app main>section.active{animation:none}}
+.social{display:flex;gap:12px;align-items:center}
+.social a{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:27px;color:#fff;transition:.2s}
+.social a:hover{transform:translateY(-3px)}
+.s-wa{background:#25d366}
+.s-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+@media(max-width:620px){.app .actions .social,.app .actions .btn-outline{grid-column:1/-1;justify-content:center}}
 </style>
 <link rel="canonical" href="https://drhosseinzolfaghari.com/">
 <meta property="og:title" content="دکتر حسین ذوالفقاری | متخصص ارولوژی در اراک">
@@ -218,8 +224,11 @@ body.app{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 <div class="actions">
 <a class="btn btn-book" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>دریافت نوبت</a>
 <a class="btn btn-online" href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/" target="_blank" rel="noopener"><i class="fa-solid fa-video" aria-hidden="true"></i>ویزیت آنلاین</a>
-<a class="btn btn-primary btn-wa" href="https://wa.me/989024669344" target="_blank"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>ارتباط از طریق واتس‌اپ</a>
 <a class="btn btn-outline" href="#schedule">مشاهده برنامه درمانگاه</a>
+<div class="social">
+<a class="s-wa" href="https://wa.me/989024669344" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<a class="s-ig" href="https://instagram.com/dr.zolfaghari.urologist" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+</div>
 </div>
 </div>
 <div class="portrait-wrap">
