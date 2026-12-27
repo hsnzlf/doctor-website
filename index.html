@@ -5,232 +5,672 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#071d35">
 <title>دکتر حسین ذوالفقاری | متخصص ارولوژی در اراک</title>
-<meta name="description" content="دکتر حسین ذوالفقاری، متخصص ارولوژی (اورولوژی) در اراک: درمان سنگ کلیه و حالب، پروستات، ناباروری مردان و واریکوسل. برنامه درمانگاه و نوبت‌دهی.">
+<meta name="description" content="دکتر حسین ذوالفقاری، متخصص ارولوژی در اراک: درمان سنگ کلیه و حالب، پروستات، ناباروری مردان و واریکوسل.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <style>
-:root{--navy:#071d35;--cyan:#78dbe8;--gold:#d8bd83;--white:#fff}
+:root{
+ --navy:#071d35;
+ --cyan:#78dbe8;
+ --gold:#d8bd83;
+ --white:#fff;
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Vazirmatn',sans-serif;background:var(--navy);color:white;line-height:1.9}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+ font-family:'Vazirmatn',sans-serif;
+ background:var(--navy);
+ color:white;
+ line-height:1.9;
+ padding-bottom:100px;
+}
 a{color:inherit;text-decoration:none}
 .container{width:min(1160px,91%);margin:auto}
 
 /* HEADER */
-header{position:fixed;top:0;left:0;width:100%;z-index:100;background:rgba(5,22,40,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.12)}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-/* نام بالای سایت: آبی */
-.logo{font-size:19px;font-weight:800;color:#4da3ff}
-nav{display:flex;gap:25px;font-size:13px;color:#e0eaf2}
+header{
+ position:fixed;
+ top:0;left:0;width:100%;
+ z-index:100;
+ background:rgba(5,22,40,.82);
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav{
+ min-height:76px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+}
+.logo{
+ font-size:19px;
+ font-weight:800;
+ color:#4da3ff;
+}
+nav{
+ display:flex;
+ gap:25px;
+ font-size:13px;
+ color:#e0eaf2;
+}
 nav a:hover{color:var(--cyan)}
-.menu-btn{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer}
+.menu-btn{
+ display:none;
+ background:none;
+ border:0;
+ color:white;
+ font-size:25px;
+ cursor:pointer;
+}
+#lang{
+ margin-inline-start:auto;
+ background:none;
+ border:1px solid var(--cyan);
+ color:var(--cyan);
+ border-radius:20px;
+ padding:4px 14px;
+ font:600 13px 'Vazirmatn',sans-serif;
+ cursor:pointer;
+}
+.nav nav{order:-1;margin-inline-start:auto}
+.nav .logo{order:-2}
 
-.glass{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);box-shadow:0 15px 50px rgba(0,0,0,.20);border-radius:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 23px;border-radius:12px;font-size:14px;font-weight:700;transition:.25s}
-.btn-primary{background:var(--cyan);color:#08243c}
-.btn-outline{border:1px solid rgba(255,255,255,.45);color:white}
+/* GLASS */
+.glass{
+ background:rgba(255,255,255,.10);
+ border:1px solid rgba(255,255,255,.20);
+ backdrop-filter:blur(17px);
+ -webkit-backdrop-filter:blur(17px);
+ box-shadow:0 15px 50px rgba(0,0,0,.20);
+ border-radius:22px;
+}
+.btn{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ padding:12px 23px;
+ border-radius:12px;
+ font-size:14px;
+ font-weight:700;
+ transition:.25s;
+}
 .btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn-book{background:var(--gold);color:#1d1606}
+.btn-online{background:#fff;color:#08243c}
+.btn-wa{background:#25d366;color:#fff}
 
 /* HERO */
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:125px 0 75px;background:linear-gradient(110deg,rgba(4,20,37,.97),rgba(4,20,37,.88),rgba(4,20,37,.65)),url('https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=60') center/cover}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px}
+.hero{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ position:relative;
+ overflow:hidden;
+ padding:125px 0 75px;
+ background:
+ linear-gradient(110deg,rgba(4,20,37,.97),rgba(4,20,37,.88),rgba(4,20,37,.65)),
+ url('https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=60') center/cover;
+}
+.hero-grid{
+ display:grid;
+ grid-template-columns:1.05fr .95fr;
+ align-items:center;
+ gap:55px;
+}
 .hero-copy{position:relative;z-index:2}
-.eyebrow{display:inline-block;padding:7px 17px;border-radius:30px;border:1px solid rgba(120,219,232,.5);color:var(--cyan);font-size:12px;margin-bottom:20px;background:rgba(120,219,232,.08);letter-spacing:.5px}
-.doctor-name{font-size:clamp(38px,5vw,62px);font-weight:800;line-height:1.6;color:var(--gold);text-shadow:0 5px 25px rgba(216,189,131,.2);margin-bottom:5px}
-.hero-subtitle{font-size:20px;color:#f3f6f8;margin-bottom:15px;font-weight:500}
-.hero-description{max-width:620px;color:#d0dce5;font-size:15px}
-.hero-info{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.hero-info span{padding:9px 13px;border-radius:12px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);font-size:12px;color:#edf5f9;backdrop-filter:blur(10px)}
-.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+.eyebrow{
+ display:inline-block;
+ padding:7px 17px;
+ border-radius:30px;
+ border:1px solid rgba(120,219,232,.5);
+ color:var(--cyan);
+ font-size:12px;
+ margin-bottom:20px;
+ background:rgba(120,219,232,.08);
+ letter-spacing:.5px;
+}
+.doctor-name{
+ font-size:clamp(38px,5vw,62px);
+ font-weight:800;
+ line-height:1.6;
+ color:var(--gold);
+ text-shadow:0 5px 25px rgba(216,189,131,.2);
+ margin-bottom:5px;
+}
+.hero-subtitle{
+ font-size:20px;
+ color:#f3f6f8;
+ margin-bottom:15px;
+ font-weight:500;
+}
+.hero-description{
+ max-width:620px;
+ color:#d0dce5;
+ font-size:15px;
+}
+
+/* ACADEMIC CREDENTIALS */
+.hero-info{
+ display:flex;
+ flex-direction:column;
+ align-items:flex-start;
+ gap:3px;
+ margin-top:21px;
+ padding-right:13px;
+ border-right:2px solid rgba(216,189,131,.85);
+}
+.hero-info span{
+ display:block;
+ padding:0;
+ border:0;
+ border-radius:0;
+ background:none!important;
+ backdrop-filter:none;
+ color:#f4ead9!important;
+ font-size:17px;
+ font-weight:650;
+ letter-spacing:-.15px;
+ line-height:1.95;
+ text-shadow:0 1px 12px rgba(0,0,0,.32);
+}
+.hero-info span+span{
+ color:#d9e8f2!important;
+ font-weight:550;
+}
+
+/* INSTAGRAM GLASS BUTTON */
+.hero-social{
+ margin-top:20px;
+ display:flex;
+ align-items:center;
+}
+.hero-social a{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:10px;
+ padding:10px 18px;
+ border-radius:14px;
+ color:#f8f4ee;
+ font-size:14px;
+ font-weight:600;
+ text-decoration:none;
+ background:linear-gradient(
+  135deg,
+  rgba(255,255,255,.19),
+  rgba(255,255,255,.055)
+ )!important;
+ border:1px solid rgba(255,255,255,.30);
+ -webkit-backdrop-filter:blur(16px);
+ backdrop-filter:blur(16px);
+ box-shadow:
+  inset 0 1px 0 rgba(255,255,255,.20),
+  0 8px 24px rgba(0,0,0,.18);
+ transition:background .3s ease,border-color .3s ease,
+ transform .3s ease,box-shadow .3s ease;
+}
+.hero-social .s-ig{
+ background:linear-gradient(
+  135deg,
+  rgba(255,255,255,.19),
+  rgba(255,255,255,.055)
+ )!important;
+}
+.hero-social i{
+ font-size:23px;
+ color:#f3d9d1;
+ transition:color .3s ease,transform .3s ease;
+}
+.hero-social a:hover{
+ transform:translateY(-3px);
+ background:linear-gradient(
+  135deg,
+  rgba(255,255,255,.28),
+  rgba(255,255,255,.10)
+ )!important;
+ border-color:rgba(255,255,255,.48);
+ box-shadow:
+  inset 0 1px 0 rgba(255,255,255,.27),
+  0 12px 30px rgba(0,0,0,.23);
+}
+.hero-social a:hover i{
+ color:#fff;
+ transform:scale(1.08);
+}
 
 /* PORTRAIT */
-.portrait-wrap{position:relative;max-width:470px;width:100%;justify-self:center}
-.portrait-glow{position:absolute;inset:8% -5% -4% 5%;border-radius:34px;background:linear-gradient(140deg,rgba(120,219,232,.35),rgba(216,189,131,.25));filter:blur(35px)}
-.portrait-frame{position:relative;padding:10px;border:1px solid rgba(255,255,255,.35);border-radius:30px;background:rgba(255,255,255,.12);box-shadow:0 25px 80px rgba(0,0,0,.5);backdrop-filter:blur(12px)}
-.portrait{display:block;width:100%;height:min(68vh,680px);min-height:450px;object-fit:cover;object-position:center 25%;border-radius:22px}
+.portrait-wrap{
+ position:relative;
+ max-width:470px;
+ width:100%;
+ justify-self:center;
+}
+.portrait-glow{
+ position:absolute;
+ inset:8% -5% -4% 5%;
+ border-radius:34px;
+ background:linear-gradient(
+  140deg,
+  rgba(120,219,232,.35),
+  rgba(216,189,131,.25)
+ );
+ filter:blur(35px);
+}
+.portrait-frame{
+ position:relative;
+ padding:10px;
+ border:1px solid rgba(255,255,255,.35);
+ border-radius:30px;
+ background:rgba(255,255,255,.12);
+ box-shadow:0 25px 80px rgba(0,0,0,.5);
+ backdrop-filter:blur(12px);
+}
+.portrait{
+ display:block;
+ width:100%;
+ height:min(68vh,680px);
+ min-height:450px;
+ object-fit:cover;
+ object-position:center 25%;
+ border-radius:22px;
+}
 
 /* SECTIONS */
-section:not(.hero){padding:90px 0;position:relative}
-.section-title{text-align:center;margin-bottom:42px}
-.section-title small{color:var(--cyan);font-size:12px;letter-spacing:1px}
-.section-title h2{font-size:29px;margin:7px 0}
-.section-title p{color:#c3d3df;font-size:14px}
-#services{background:linear-gradient(rgba(4,23,41,.93),rgba(4,23,41,.96)),url('https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1200&q=60') center/cover}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.service{padding:23px;min-height:165px;transition:.25s}
-.service:hover{transform:translateY(-5px);background:rgba(255,255,255,.18)}
-.service .icon{font-size:25px;color:var(--cyan);margin-bottom:8px}
-.service h3{font-size:16px;margin-bottom:7px}
-.service p{font-size:13px;color:#c8d8e4}
-#schedule{background:linear-gradient(rgba(5,25,44,.91),rgba(5,25,44,.95)),url('https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=60') center/cover}
-.schedule-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.day-card{padding:22px 18px;transition:.25s}
+section:not(.hero){
+ padding:90px 0;
+ position:relative;
+ scroll-margin-top:82px;
+}
+.section-title{
+ text-align:center;
+ margin-bottom:42px;
+}
+.section-title small{
+ color:var(--cyan);
+ font-size:12px;
+ letter-spacing:1px;
+}
+.section-title h2{
+ font-size:29px;
+ margin:7px 0;
+}
+.section-title p{
+ color:#c3d3df;
+ font-size:14px;
+}
+
+/* SERVICES */
+#services{
+ background:
+ linear-gradient(rgba(4,23,41,.93),rgba(4,23,41,.96)),
+ url('https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1200&q=60') center/cover;
+}
+.services-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:17px;
+}
+.service{
+ padding:23px;
+ min-height:165px;
+ transition:.25s;
+}
+.service:hover{
+ transform:translateY(-5px);
+ background:rgba(255,255,255,.18);
+}
+.service .icon{
+ font-size:25px;
+ color:var(--cyan);
+ margin-bottom:8px;
+}
+.service h3{
+ font-size:16px;
+ margin-bottom:7px;
+}
+.service p{
+ font-size:13px;
+ color:#c8d8e4;
+}
+
+/* SCHEDULE */
+#schedule{
+ background:
+ linear-gradient(rgba(5,25,44,.91),rgba(5,25,44,.95)),
+ url('https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=60') center/cover;
+}
+.schedule-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:16px;
+}
+.day-card{
+ padding:22px 18px;
+ transition:.25s;
+}
 .day-card:hover{transform:translateY(-4px)}
-.day-card h3{color:var(--cyan);font-size:19px;padding-bottom:11px;border-bottom:1px solid rgba(255,255,255,.25);margin-bottom:12px}
+.day-card h3{
+ color:var(--cyan);
+ font-size:19px;
+ padding-bottom:11px;
+ border-bottom:1px solid rgba(255,255,255,.25);
+ margin-bottom:12px;
+}
 .shift{margin:13px 0}
 .shift-label{font-size:11px;color:var(--gold)}
 .shift-place{font-size:14px;font-weight:600}
 .empty{color:#9eabb5;font-size:12px}
-#contact{background:linear-gradient(rgba(4,22,40,.93),rgba(4,22,40,.97)),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=60') center/cover}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.contact-card{padding:23px;text-align:center;transition:.25s}
+.shift .map{
+ display:inline-block;
+ margin-top:4px;
+ font-size:12px;
+ color:var(--cyan);
+ border:1px solid var(--cyan);
+ border-radius:14px;
+ padding:1px 10px;
+}
+.map::after{content:"مسیریابی"}
+html[lang=en] .map::after{content:"Directions"}
+.day-card.today{
+ border:2px solid var(--gold);
+ background:rgba(216,189,131,.16);
+}
+.today h3::after{
+ content:" · امروز";
+ font-size:12px;
+ color:var(--gold);
+}
+html[lang=en] .today h3::after{content:" · Today"}
+
+/* CONTACT */
+#contact{
+ background:
+ linear-gradient(rgba(4,22,40,.93),rgba(4,22,40,.97)),
+ url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=60') center/cover;
+}
+.book-row{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:12px;
+ margin-bottom:28px;
+}
+.book-row .btn{min-width:200px}
+.book-row .btn i{margin-inline-end:8px;font-size:16px}
+.contact-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px;
+}
+.contact-card{
+ display:block;
+ padding:23px;
+ text-align:center;
+ transition:.25s;
+}
 .contact-card:hover{transform:translateY(-4px)}
-.contact-card .icon{font-size:26px;color:var(--cyan)}
-.contact-card h3{font-size:16px;margin:8px 0}
-.contact-card p{font-size:13px;color:#d1e0e9}
-.contact-card a{color:var(--cyan)}
-footer{text-align:center;padding:24px 10px;background:#041323;color:#9eb1c1;font-size:12px}
-.whatsapp-float{position:fixed;bottom:22px;left:22px;z-index:200;width:55px;height:55px;border-radius:50%;background:#20c875;color:white;display:flex;align-items:center;justify-content:center;font-size:25px;box-shadow:0 7px 25px rgba(0,0,0,.4);transition:.2s}
+.contact-card .icon{
+ font-size:26px;
+ color:var(--cyan);
+}
+.contact-card h3{
+ font-size:16px;
+ margin:8px 0;
+}
+.contact-card p{
+ font-size:13px;
+ color:#d1e0e9;
+}
+.contact-card span{color:var(--cyan)}
+
+/* FOOTER */
+footer{
+ text-align:center;
+ padding:24px 10px;
+ background:#041323;
+ color:#9eb1c1;
+ font-size:12px;
+}
+.whatsapp-float{
+ position:fixed;
+ bottom:22px;
+ left:22px;
+ z-index:200;
+ width:55px;
+ height:55px;
+ border-radius:50%;
+ background:#20c875;
+ color:white;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:25px;
+ box-shadow:0 7px 25px rgba(0,0,0,.4);
+ transition:.2s;
+}
 .whatsapp-float:hover{transform:scale(1.08)}
 
-@media(max-width:850px){
-.hero-grid{grid-template-columns:1fr .85fr;gap:25px}
-.portrait{min-height:380px;height:55vh}
-.services-grid,.schedule-grid{grid-template-columns:repeat(2,1fr)}
+/* BOTTOM NAVIGATION */
+.tabs{
+ position:fixed;
+ z-index:300;
+ left:12px;
+ right:12px;
+ bottom:calc(10px + env(safe-area-inset-bottom,0px));
+ max-width:520px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:repeat(6,minmax(0,1fr));
+ gap:2px;
+ padding:7px;
+ border-radius:34px;
+ background:rgba(255,255,255,.13);
+ border:1px solid rgba(255,255,255,.25);
+ backdrop-filter:blur(24px) saturate(180%);
+ -webkit-backdrop-filter:blur(24px) saturate(180%);
+ box-shadow:
+  0 10px 35px rgba(0,0,0,.45),
+  inset 0 1px 0 rgba(255,255,255,.25);
 }
-@media(max-width:620px){
-nav{display:none;position:absolute;top:76px;right:0;width:100%;background:#071d35;padding:20px;flex-direction:column;gap:15px}
-nav.open{display:flex}
-.menu-btn{display:block}
-.hero{padding-top:110px;min-height:auto}
-.hero-grid{grid-template-columns:1fr;gap:28px}
-.portrait-wrap{max-width:310px}
-.portrait{height:390px;min-height:0}
-.hero-copy{text-align:center}
-.hero-info,.actions{justify-content:center}
-.hero-description{margin:auto}
-.hero-subtitle{font-size:17px}
-.services-grid,.schedule-grid,.contact-grid{grid-template-columns:1fr}
-.section-title h2{font-size:25px}
-section:not(.hero){padding:70px 0}
+.tab{
+ min-width:0;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ gap:2px;
+ padding:7px 1px;
+ border-radius:26px;
+ color:#dbe7ef;
+ transition:.25s;
 }
-#lang{margin-inline-start:auto;background:none;border:1px solid var(--cyan);color:var(--cyan);border-radius:20px;padding:4px 14px;font:600 13px 'Vazirmatn',sans-serif;cursor:pointer}
-.nav nav{order:-1;margin-inline-start:auto}
-.nav .logo{order:-2}
-html[lang=en] .doctor-name{font-size:clamp(34px,4vw,52px);line-height:1.3}
+.tab i{font-size:19px}
+.tab b{
+ font-size:10px;
+ font-weight:600;
+ white-space:nowrap;
+}
+.tab.on{
+ background:rgba(255,255,255,.18);
+ color:var(--cyan);
+}
+.tab-book{
+ background:var(--gold);
+ color:#1d1606;
+}
+.tab:active{transform:scale(.92)}
 
-.bar{display:none}
-.shift .map{display:inline-block;margin-top:4px;font-size:12px;color:var(--cyan);border:1px solid var(--cyan);border-radius:14px;padding:1px 10px}
-.map::after{content:"مسیریابی"} html[lang=en] .map::after{content:"Directions"}
-.day-card.today{border:2px solid var(--gold);background:rgba(216,189,131,.16)}
-.today h3::after{content:" · امروز";font-size:12px;color:var(--gold)} html[lang=en] .today h3::after{content:" · Today"}
+/* ONLINE VISIT - DISTINCT ROSE GOLD COLOR */
+.tab-online{
+ background:rgba(193,112,83,.24)!important;
+ color:#ffd0b8!important;
+ border:1px solid rgba(255,184,151,.42);
+}
+.tab-online.on{
+ background:rgba(193,112,83,.42)!important;
+ color:#fff0e7!important;
+ border-color:rgba(255,207,184,.72);
+}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+ .hero-grid{
+  grid-template-columns:1fr .85fr;
+  gap:25px;
+ }
+ .portrait{min-height:380px;height:55vh}
+ .services-grid,.schedule-grid{grid-template-columns:repeat(2,1fr)}
+ .hero-info{
+  align-items:center;
+  padding-right:0;
+  border-right:0;
+  border-bottom:2px solid rgba(216,189,131,.75);
+  padding-bottom:8px;
+ }
+}
 @media(max-width:620px){
- .whatsapp-float{display:none}
- body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
- .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:200;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(5,22,40,.95)}
- .bar .btn-primary{background:#25d366}
- .hero{padding:96px 0 40px}
- .hero-grid{gap:14px}
- .portrait-wrap{order:-1;width:180px}
+ nav{
+  display:none;
+  position:absolute;
+  top:76px;
+  right:0;
+  width:100%;
+  background:#071d35;
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+ }
+ nav.open{display:flex}
+ .menu-btn{display:block}
+
+ .hero{
+  padding:100px 0 42px;
+  min-height:auto;
+ }
+ .hero-grid{
+  grid-template-columns:1fr;
+  gap:14px;
+ }
+ .portrait-wrap{
+  order:-1;
+  width:180px;
+  max-width:180px;
+ }
  .portrait-glow{display:none}
- .portrait-frame{padding:5px;border-radius:50%}
- .portrait{width:168px;height:168px;min-height:0;border-radius:50%;object-position:center top}
- .eyebrow,.actions{display:none}
+ .portrait-frame{
+  padding:5px;
+  border-radius:50%;
+ }
+ .portrait{
+  width:168px;
+  height:168px;
+  min-height:0;
+  border-radius:50%;
+  object-position:center top;
+ }
+ .hero-copy{text-align:center}
+ .hero-description{margin:auto}
+ .hero-subtitle{font-size:17px}
  .doctor-name{font-size:32px}
- .services-grid{grid-template-columns:1fr 1fr;gap:10px}
- .service{min-height:0;padding:14px;cursor:pointer}
+ .eyebrow{display:none}
+
+ .hero-info{
+  align-items:center;
+  margin-top:17px;
+ }
+ .hero-info span{
+  font-size:15px;
+  line-height:1.9;
+ }
+ .hero-social{margin-top:14px}
+ .hero-social a{
+  padding:9px 16px;
+  font-size:13px;
+ }
+ .hero-social i{font-size:21px}
+
+ .services-grid{
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+ }
+ .service{
+  min-height:0;
+  padding:14px;
+  cursor:pointer;
+ }
  .service h3{font-size:13px}
  .service h3::after{content:" ＋";color:var(--cyan)}
  .service p{display:none;font-size:12px}
  .service.open{grid-column:1/-1}
  .service.open p{display:block}
  .service.open h3::after{content:" −"}
-}
 
-.btn-book{background:var(--gold);color:#1d1606}
-.btn-online{background:#fff;color:#08243c}
-.book-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:28px}
-.book-row .btn{min-width:200px}
-@media(max-width:620px){
- body{padding-bottom:calc(128px + env(safe-area-inset-bottom,0px))}
- .bar{gap:8px}
- .bar .btn{padding:8px 10px}
- .book-row .btn{width:100%}
-}
-.btn-wa,.btn-primary.btn-wa{background:#25d366;color:#fff}
-.btn-wa i{margin-inline-end:8px;font-size:18px}
-.contact-card{display:block}
-.contact-card span{color:var(--cyan)}
-.btn-book i,.btn-online i{margin-inline-end:8px;font-size:16px}
-.hero-info span:nth-child(1){background:rgba(216,189,131,.20);border-color:var(--gold);color:#f6e3b8}
-.hero-info span:nth-child(2){background:rgba(120,219,232,.18);border-color:var(--cyan);color:#d5f8fd}
+ .schedule-grid,.contact-grid{grid-template-columns:1fr}
+ .section-title h2{font-size:25px}
+ section:not(.hero){padding:70px 0}
 
-.tabs{position:fixed;z-index:300;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));max-width:520px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);padding:7px;border-radius:34px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);box-shadow:0 10px 35px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.25)}
-.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:7px 0;border-radius:26px;color:#dbe7ef;transition:.25s}
-.tab i{font-size:19px}.tab b{font-size:10px;font-weight:600}
-.tab.on{background:rgba(255,255,255,.18);color:var(--cyan)}
-.tab.main{background:var(--gold);color:#1d1606}
-.tab:active{transform:scale(.92)}
-body.app{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
-.app .bar,.app .whatsapp-float,.app header nav,.app .menu-btn{display:none}
-.app main>section:not(.active){display:none}
-.app main>section.active{animation:page .35s ease}
-.app .hero{min-height:100vh}
-@keyframes page{from{opacity:0;transform:translateY(18px)}}
-@media(max-width:620px){
- .app .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
- .app .actions .btn{padding:11px 6px;font-size:13px}
- .app .hero{min-height:100vh;padding-bottom:20px}
-}
-@media(prefers-reduced-motion:reduce){.app main>section.active{animation:none}}
-.social{display:flex;gap:12px;align-items:center}
-.social a{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:27px;color:#fff;transition:.2s}
-.social a:hover{transform:translateY(-3px)}
-.s-wa{background:#25d366}
-.s-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
-@media(max-width:620px){.app .actions .social,.app .actions .btn-outline{grid-column:1/-1;justify-content:center}}
-
-/* Requested refinements: continuous page scrolling and responsive section navigation */
-html{scroll-padding-top:82px}
-main>section{scroll-margin-top:82px}
-.hero-info{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:22px}
-.hero-info span{display:block;padding:0;border:0;border-radius:0;background:none!important;backdrop-filter:none;color:#8fe5ee!important;font-size:17px;font-weight:600;line-height:2}
-.hero-social{margin-top:20px}
-.hero-social a{display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border-radius:14px;color:#fff;font-size:14px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.2);transition:.2s}
-.hero-social a:hover{transform:translateY(-3px)}
-.hero-social i{font-size:23px}
-.tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
-.tab{min-width:0}
-.tab b{font-size:10px;white-space:nowrap}
-.tab-online{background:rgba(120,219,232,.16);color:#a7f0f5}
-.tab-book{background:var(--gold);color:#1d1606}
-.tab.main{background:transparent}
-.bar{display:none!important}
-body{padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}
-.app main>section:not(.active){display:block}
-.app main>section.active{animation:none}
-.app .bar,.app .whatsapp-float,.app header nav,.app .menu-btn{display:initial}
-@media(max-width:850px){
- .hero-info{align-items:center}
-}
-@media(max-width:620px){
  body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
- .hero{min-height:auto;padding:100px 0 42px}
- .hero-info{align-items:center;margin-top:17px}
- .hero-info span{font-size:15px;line-height:1.9}
- .hero-social{margin-top:14px}
- .hero-social a{padding:8px 13px}
- .tabs{left:7px;right:7px;bottom:calc(7px + env(safe-area-inset-bottom,0px));gap:2px;padding:6px 4px}
+ .tabs{
+  left:7px;
+  right:7px;
+  bottom:calc(7px + env(safe-area-inset-bottom,0px));
+  gap:2px;
+  padding:6px 4px;
+ }
  .tab{padding:7px 1px}
  .tab i{font-size:17px}
  .tab b{font-size:9px}
- .app .actions{display:none}
+ .whatsapp-float{display:none}
+ .book-row .btn{width:100%}
 }
-
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  scroll-behavior:auto!important;
+  transition:none!important;
+ }
+}
+html[lang=en] .doctor-name{
+ font-size:clamp(34px,4vw,52px);
+ line-height:1.3;
+}
 </style>
+
 <link rel="canonical" href="https://drhosseinzolfaghari.com/">
 <meta property="og:title" content="دکتر حسین ذوالفقاری | متخصص ارولوژی در اراک">
-<meta property="og:description" content="دکتر حسین ذوالفقاری، متخصص ارولوژی (اورولوژی) در اراک: درمان سنگ کلیه و حالب، پروستات، ناباروری مردان و واریکوسل. برنامه درمانگاه و نوبت‌دهی.">
+<meta property="og:description" content="دکتر حسین ذوالفقاری، متخصص ارولوژی در اراک">
 <meta property="og:image" content="https://drhosseinzolfaghari.com/doctor.png">
 <meta property="og:url" content="https://drhosseinzolfaghari.com/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Physician", "name": "دکتر حسین ذوالفقاری", "alternateName": "Dr. Hossein Zolfaghari", "url": "https://drhosseinzolfaghari.com/", "image": "https://drhosseinzolfaghari.com/doctor.png", "telephone": "+989024669344", "medicalSpecialty": "Urologic", "address": {"@type": "PostalAddress", "addressLocality": "اراک", "addressRegion": "مرکزی", "addressCountry": "IR"}, "sameAs": ["https://instagram.com/dr.zolfaghari.urologist"]}</script>
-<meta name="google-site-verification" content="7exSTvCYP8Ei8iL4TPe7Co8cU3uX6cqDo9WYoL2JJss" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Physician",
+ "name":"دکتر حسین ذوالفقاری",
+ "alternateName":"Dr. Hossein Zolfaghari",
+ "url":"https://drhosseinzolfaghari.com/",
+ "image":"https://drhosseinzolfaghari.com/doctor.png",
+ "telephone":"+989024669344",
+ "medicalSpecialty":"Urologic",
+ "address":{
+  "@type":"PostalAddress",
+  "addressLocality":"اراک",
+  "addressRegion":"مرکزی",
+  "addressCountry":"IR"
+ },
+ "sameAs":["https://instagram.com/dr.zolfaghari.urologist"]
+}
+</script>
+<meta name="google-site-verification" content="7exSTvCYP8Ei8iL4TPe7Co8cU3uX6cqDo9WYoL2JJss">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="doctor.png">
 </head>
+
 <body>
 
 <header>
@@ -248,152 +688,503 @@ body{padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}
 </header>
 
 <main>
+
+<!-- HOME -->
 <section class="hero" id="home">
 <div class="container hero-grid">
+
 <div class="hero-copy">
 <div class="eyebrow">UROLOGY · ANDROLOGY · INFERTILITY</div>
+
 <h1 class="doctor-name">دکتر حسین ذوالفقاری</h1>
-<div class="hero-subtitle">جراح و متخصص کلیه و مجاری ادراری - تناسلی و ناباروری</div>
-<p class="hero-description">ارائه خدمات تشخیصی، درمانی و جراحی در بیماری‌های دستگاه ادراری و تناسلی، با رویکرد علمی و مبتنی بر دانش روز پزشکی.</p>
+
+<div class="hero-subtitle">
+جراح و متخصص کلیه و مجاری ادراری - تناسلی و ناباروری
+</div>
+
+<p class="hero-description">
+ارائه خدمات تشخیصی، درمانی و جراحی در بیماری‌های دستگاه ادراری و تناسلی، با رویکرد علمی و مبتنی بر دانش روز پزشکی.
+</p>
+
 <div class="hero-info">
 <span>عضو هیأت علمی و مدرس دانشگاه علوم پزشکی اراک</span>
 <span>بورد تخصصی ارولوژی از دانشگاه شهید بهشتی تهران (قطب ارولوژی)</span>
 </div>
+
 <div class="hero-social">
-<a class="s-ig" href="https://instagram.com/dr.zolfaghari.urologist" target="_blank" rel="noopener" aria-label="Instagram">
-<i class="fa-brands fa-instagram" aria-hidden="true"></i><span>اینستاگرام</span>
+<a class="s-ig"
+ href="https://instagram.com/dr.zolfaghari.urologist"
+ target="_blank"
+ rel="noopener"
+ aria-label="Instagram">
+<i class="fa-brands fa-instagram" aria-hidden="true"></i>
+<span>اینستاگرام</span>
 </a>
 </div>
 </div>
+
 <div class="portrait-wrap">
 <div class="portrait-glow"></div>
 <div class="portrait-frame">
-<img class="portrait" src="./doctor.png" alt="پرتره دکتر حسین ذوالفقاری" onerror="this.style.display='none'; document.getElementById('photo-error').style.display='block';">
-<div id="photo-error" style="display:none;padding:35px;text-align:center;color:#fff">تصویر پیدا نشد.<br>لطفاً فایل doctor.png را کنار index.html قرار دهید.</div>
+<img class="portrait"
+ src="./doctor.png"
+ alt="پرتره دکتر حسین ذوالفقاری"
+ onerror="this.style.display='none'; document.getElementById('photo-error').style.display='block';">
+<div id="photo-error" style="display:none;padding:35px;text-align:center;color:#fff">
+تصویر پیدا نشد.
+<br>
+لطفاً فایل doctor.png را کنار index.html قرار دهید.
 </div>
 </div>
+</div>
+
 </div>
 </section>
 
+<!-- SERVICES -->
 <section id="services">
 <div class="container">
-<div class="section-title"><small>MEDICAL SERVICES</small><h2>خدمات تخصصی</h2><p>خدمات تشخیصی، درمانی و جراحی اورولوژی</p></div>
+
+<div class="section-title">
+<small>MEDICAL SERVICES</small>
+<h2>خدمات تخصصی</h2>
+<p>خدمات تشخیصی، درمانی و جراحی اورولوژی</p>
+</div>
+
 <div class="services-grid">
-<article class="service glass"><div class="icon">✦</div><h3>جراحی سنگ کلیه (PCNL)</h3><p>درمان سنگ‌های کلیه با روش جراحی از راه پوست و تکنیک‌های اندویورولوژی.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>جراحی سنگ حالب (TUL)</h3><p>درمان آندوسکوپیک سنگ‌های حالب با روش یورتروسکوپی و لیزر.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>بیماری‌های پروستات</h3><p>بررسی و درمان بزرگی خوش‌خیم پروستات و مشکلات ادراری مردان.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>ناباروری مردان</h3><p>ارزیابی و درمان اختلالات باروری و مشکلات مرتبط با کیفیت اسپرم.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>واریکوسل</h3><p>تشخیص و درمان واریکوسل و بررسی تأثیر آن بر باروری مردان.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>بیماری‌های کلیه و مجاری ادراری</h3><p>ارزیابی و درمان بیماری‌های کلیه، مثانه، حالب و مجرای ادرار.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>اختلالات جنسی مردان</h3><p>ارزیابی و درمان مشکلات سلامت و عملکرد جنسی مردان.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>تومورهای دستگاه ادراری</h3><p>بررسی و پیگیری بیماری‌های تومورال کلیه، مثانه و پروستات.</p></article>
-<article class="service glass"><div class="icon">✦</div><h3>بیماری‌های دستگاه تناسلی</h3><p>تشخیص و درمان بیماری‌های دستگاه تناسلی مردان.</p></article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>جراحی سنگ کلیه (PCNL)</h3>
+<p>درمان سنگ‌های کلیه با روش جراحی از راه پوست و تکنیک‌های اندویورولوژی.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>جراحی سنگ حالب (TUL)</h3>
+<p>درمان آندوسکوپیک سنگ‌های حالب با روش یورتروسکوپی و لیزر.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>بیماری‌های پروستات</h3>
+<p>بررسی و درمان بزرگی خوش‌خیم پروستات و مشکلات ادراری مردان.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>ناباروری مردان</h3>
+<p>ارزیابی و درمان اختلالات باروری و مشکلات مرتبط با کیفیت اسپرم.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>واریکوسل</h3>
+<p>تشخیص و درمان واریکوسل و بررسی تأثیر آن بر باروری مردان.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>بیماری‌های کلیه و مجاری ادراری</h3>
+<p>ارزیابی و درمان بیماری‌های کلیه، مثانه، حالب و مجرای ادرار.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>اختلالات جنسی مردان</h3>
+<p>ارزیابی و درمان مشکلات سلامت و عملکرد جنسی مردان.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>تومورهای دستگاه ادراری</h3>
+<p>بررسی و پیگیری بیماری‌های تومورال کلیه، مثانه و پروستات.</p>
+</article>
+
+<article class="service glass">
+<div class="icon">✦</div>
+<h3>بیماری‌های دستگاه تناسلی</h3>
+<p>تشخیص و درمان بیماری‌های دستگاه تناسلی مردان.</p>
+</article>
+
 </div>
 </div>
 </section>
 
+<!-- SCHEDULE -->
 <section id="schedule">
 <div class="container">
-<div class="section-title"><small>WEEKLY SCHEDULE</small><h2>برنامه درمانگاه</h2><p>برنامه هفتگی بیمارستان و درمانگاه در اراک</p></div>
-<div class="schedule-grid">
-<div class="day-card glass"><h3>شنبه</h3>
-<div class="shift"><div class="shift-label">☀ صبح</div><div class="shift-place">بیمارستان ولیعصر</div></div>
-<div class="shift"><div class="shift-label">☾ عصر</div><div class="shift-place">درمانگاه امام رضا</div></div></div>
-<div class="day-card glass"><h3>یکشنبه</h3>
-<div class="shift"><div class="shift-label">☀ صبح</div><div class="empty">برنامه‌ای ثبت نشده</div></div>
-<div class="shift"><div class="shift-label">☾ عصر</div><div class="shift-place">درمانگاه امام رضا</div></div></div>
-<div class="day-card glass"><h3>دوشنبه</h3>
-<div class="shift"><div class="shift-label">☀ صبح</div><div class="shift-place">بیمارستان امیرالمؤمنین</div></div>
-<div class="shift"><div class="shift-label">☾ عصر</div><div class="shift-place">بیمارستان ولیعصر</div></div></div>
-<div class="day-card glass"><h3>سه‌شنبه</h3>
-<div class="shift"><div class="shift-label">☀ صبح</div><div class="shift-place">بیمارستان امیرالمؤمنین</div></div>
-<div class="shift"><div class="shift-label">☾ عصر</div><div class="shift-place">بیمارستان ولیعصر</div></div></div>
+
+<div class="section-title">
+<small>WEEKLY SCHEDULE</small>
+<h2>برنامه درمانگاه</h2>
+<p>برنامه هفتگی بیمارستان و درمانگاه در اراک</p>
 </div>
-<p style="text-align:center;color:#b8cad8;font-size:12px;margin-top:22px">برای هماهنگی مراجعه و اطمینان از برنامه درمانگاه، لطفاً از طریق واتس‌اپ تماس بگیرید.</p>
+
+<div class="schedule-grid">
+
+<div class="day-card glass">
+<h3>شنبه</h3>
+<div class="shift">
+<div class="shift-label">☀ صبح</div>
+<div class="shift-place">بیمارستان ولیعصر</div>
+</div>
+<div class="shift">
+<div class="shift-label">☾ عصر</div>
+<div class="shift-place">درمانگاه امام رضا</div>
+</div>
+</div>
+
+<div class="day-card glass">
+<h3>یکشنبه</h3>
+<div class="shift">
+<div class="shift-label">☀ صبح</div>
+<div class="empty">برنامه‌ای ثبت نشده</div>
+</div>
+<div class="shift">
+<div class="shift-label">☾ عصر</div>
+<div class="shift-place">درمانگاه امام رضا</div>
+</div>
+</div>
+
+<div class="day-card glass">
+<h3>دوشنبه</h3>
+<div class="shift">
+<div class="shift-label">☀ صبح</div>
+<div class="shift-place">بیمارستان امیرالمؤمنین</div>
+</div>
+<div class="shift">
+<div class="shift-label">☾ عصر</div>
+<div class="shift-place">بیمارستان ولیعصر</div>
+</div>
+</div>
+
+<div class="day-card glass">
+<h3>سه‌شنبه</h3>
+<div class="shift">
+<div class="shift-label">☀ صبح</div>
+<div class="shift-place">بیمارستان امیرالمؤمنین</div>
+</div>
+<div class="shift">
+<div class="shift-label">☾ عصر</div>
+<div class="shift-place">بیمارستان ولیعصر</div>
+</div>
+</div>
+
+</div>
+
+<p style="text-align:center;color:#b8cad8;font-size:12px;margin-top:22px">
+برای هماهنگی مراجعه و اطمینان از برنامه درمانگاه، لطفاً از طریق واتس‌اپ تماس بگیرید.
+</p>
+
 </div>
 </section>
 
+<!-- CONTACT -->
 <section id="contact">
 <div class="container">
-<div class="section-title"><small>CONTACT</small><h2>ارتباط و نوبت‌دهی</h2><p>برای هماهنگی و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p></div>
-<div class="book-row">
-<a class="btn btn-book" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>دریافت نوبت</a>
-<a class="btn btn-online" href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/" target="_blank" rel="noopener"><i class="fa-solid fa-video" aria-hidden="true"></i>ویزیت آنلاین</a>
+
+<div class="section-title">
+<small>CONTACT</small>
+<h2>ارتباط و نوبت‌دهی</h2>
+<p>برای هماهنگی و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
 </div>
+
+<div class="book-row">
+
+<a class="btn btn-book"
+ href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking"
+ target="_blank" rel="noopener">
+<i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+دریافت نوبت
+</a>
+
+<a class="btn btn-online"
+ href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/"
+ target="_blank" rel="noopener">
+<i class="fa-solid fa-video" aria-hidden="true"></i>
+ویزیت آنلاین
+</a>
+
+</div>
+
 <div class="contact-grid">
-<a class="contact-card glass" href="tel:+989024669344"><div class="icon">✆</div><h3>تماس تلفنی</h3><p><span>۰۹۰۲۴۶۶۹۳۴۴</span></p></a>
-<a class="contact-card glass" href="https://wa.me/989024669344" target="_blank" rel="noopener"><div class="icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div><h3>واتس‌اپ</h3><p><span>ارسال پیام و هماهنگی نوبت</span></p></a>
-<a class="contact-card glass" href="https://instagram.com/dr.zolfaghari.urologist" target="_blank" rel="noopener"><div class="icon"><i class="fa-brands fa-instagram" aria-hidden="true"></i></div><h3>اینستاگرام</h3><p><span>@dr.zolfaghari.urologist</span></p></a>
+
+<a class="contact-card glass" href="tel:+989024669344">
+<div class="icon">✆</div>
+<h3>تماس تلفنی</h3>
+<p><span>۰۹۰۲۴۶۶۹۳۴۴</span></p>
+</a>
+
+<a class="contact-card glass"
+ href="https://wa.me/989024669344"
+ target="_blank" rel="noopener">
+<div class="icon">
+<i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</div>
+<h3>واتس‌اپ</h3>
+<p><span>ارسال پیام و هماهنگی نوبت</span></p>
+</a>
+
+<a class="contact-card glass"
+ href="https://instagram.com/dr.zolfaghari.urologist"
+ target="_blank" rel="noopener">
+<div class="icon">
+<i class="fa-brands fa-instagram" aria-hidden="true"></i>
+</div>
+<h3>اینستاگرام</h3>
+<p><span>@dr.zolfaghari.urologist</span></p>
+</a>
+
 </div>
 </div>
 </section>
+
 </main>
 
-<footer>© تمامی حقوق این وب‌سایت متعلق به دکتر حسین ذوالفقاری است.</footer>
-<a class="whatsapp-float" href="https://wa.me/989024669344" target="_blank" aria-label="واتس‌اپ"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<footer>
+© تمامی حقوق این وب‌سایت متعلق به دکتر حسین ذوالفقاری است.
+</footer>
+
+<a class="whatsapp-float"
+ href="https://wa.me/989024669344"
+ target="_blank"
+ aria-label="واتس‌اپ">
+<i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<!-- BOTTOM NAV -->
+<div class="tabs" aria-label="ناوبری اصلی">
+
+<a class="tab on" href="#home">
+<i class="fa-solid fa-house" aria-hidden="true"></i>
+<b>خانه</b>
+</a>
+
+<a class="tab" href="#services">
+<i class="fa-solid fa-stethoscope" aria-hidden="true"></i>
+<b>خدمات</b>
+</a>
+
+<a class="tab tab-book"
+ href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking"
+ target="_blank" rel="noopener">
+<i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+<b>نوبت</b>
+</a>
+
+<a class="tab tab-online"
+ href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/"
+ target="_blank" rel="noopener">
+<i class="fa-solid fa-video" aria-hidden="true"></i>
+<b>ویزیت آنلاین</b>
+</a>
+
+<a class="tab" href="#schedule">
+<i class="fa-solid fa-clock" aria-hidden="true"></i>
+<b>درمانگاه</b>
+</a>
+
+<a class="tab" href="#contact">
+<i class="fa-solid fa-phone" aria-hidden="true"></i>
+<b>تماس</b>
+</a>
+
+</div>
 
 <script>
-// لینک نشان یا بلدِ هر مرکز را بین '' بگذارید؛ دکمه فقط وقتی لینک باشد نمایش داده می‌شود
-const MAPS={'بیمارستان ولیعصر':'','درمانگاه امام رضا':'','بیمارستان امیرالمؤمنین':''};
+// لینک مسیریابی مراکز را در صورت نیاز وارد کنید
+const MAPS={
+ 'بیمارستان ولیعصر':'',
+ 'درمانگاه امام رضا':'',
+ 'بیمارستان امیرالمؤمنین':''
+};
+
 document.querySelectorAll('.shift-place').forEach(p=>{
  const url=MAPS[p.textContent.trim()];
- if(url){const a=document.createElement('a');a.className='map';a.href=url;a.target='_blank';a.rel='noopener';p.after(document.createElement('br'),a)}
+ if(url){
+  const a=document.createElement('a');
+  a.className='map';
+  a.href=url;
+  a.target='_blank';
+  a.rel='noopener';
+  p.after(document.createElement('br'),a);
+ }
 });
-const i=[6,0,1,2].indexOf(new Date().getDay());
-if(i>-1)document.querySelectorAll('.day-card')[i].classList.add('today');
-document.querySelectorAll('.service').forEach(c=>{
- c.tabIndex=0;
- const t=()=>c.classList.toggle('open');
- c.onclick=t;
- c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}};
+
+// مشخص کردن روز جاری
+const dayIndex=[6,0,1,2].indexOf(new Date().getDay());
+if(dayIndex>-1){
+ document.querySelectorAll('.day-card')[dayIndex].classList.add('today');
+}
+
+// باز و بسته شدن توضیحات خدمات در موبایل
+document.querySelectorAll('.service').forEach(card=>{
+ card.tabIndex=0;
+ const toggle=()=>card.classList.toggle('open');
+ card.onclick=toggle;
+ card.onkeydown=e=>{
+  if(e.key==='Enter'||e.key===' '){
+   e.preventDefault();
+   toggle();
+  }
+ };
 });
-</script>
-<div class="tabs" aria-label="ناوبری اصلی">
-<a class="tab on" href="#home"><i class="fa-solid fa-house" aria-hidden="true"></i><b>خانه</b></a>
-<a class="tab" href="#services"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i><b>خدمات</b></a>
-<a class="tab tab-book" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><b>نوبت</b></a>
-<a class="tab tab-online" href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/" target="_blank" rel="noopener"><i class="fa-solid fa-video" aria-hidden="true"></i><b>ویزیت آنلاین</b></a>
-<a class="tab" href="#schedule"><i class="fa-solid fa-clock" aria-hidden="true"></i><b>درمانگاه</b></a>
-<a class="tab" href="#contact"><i class="fa-solid fa-phone" aria-hidden="true"></i><b>تماس</b></a>
-</div>
-<script>
+
+// تغییر خودکار گزینه فعال نوار پایین بر اساس اسکرول
 const pageSections=[...document.querySelectorAll('main>section')];
 const sectionTabs=[...document.querySelectorAll('.tab[href^="#"]')];
+
 const setActiveSection=id=>{
- sectionTabs.forEach(tab=>tab.classList.toggle('on',tab.getAttribute('href')==='#'+id));
+ sectionTabs.forEach(tab=>{
+  tab.classList.toggle('on',tab.getAttribute('href')==='#'+id);
+ });
 };
+
 const sectionObserver=new IntersectionObserver(entries=>{
- const visible=entries.filter(entry=>entry.isIntersecting)
-   .sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+ const visible=entries
+  .filter(entry=>entry.isIntersecting)
+  .sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+
  if(visible)setActiveSection(visible.target.id);
-},{rootMargin:'-18% 0px -52% 0px',threshold:[0,.15,.3,.5,.7]});
+
+},{
+ rootMargin:'-18% 0px -52% 0px',
+ threshold:[0,.15,.3,.5,.7]
+});
+
 pageSections.forEach(section=>sectionObserver.observe(section));
-sectionTabs.forEach(tab=>tab.addEventListener('click',()=>{
- const target=document.querySelector(tab.getAttribute('href'));
- if(target)setActiveSection(target.id);
-}));
+
+sectionTabs.forEach(tab=>{
+ tab.addEventListener('click',()=>{
+  const target=document.querySelector(tab.getAttribute('href'));
+  if(target)setActiveSection(target.id);
+ });
+});
+
 if(location.hash && document.querySelector(location.hash)){
- setTimeout(()=>document.querySelector(location.hash).scrollIntoView({behavior:'smooth'}),100);
+ setTimeout(()=>{
+  document.querySelector(location.hash).scrollIntoView({behavior:'smooth'});
+ },100);
+}
+
+// ترجمه فارسی و انگلیسی
+const EN={
+ "خانه":"Home",
+ "خدمات":"Services",
+ "نوبت":"Book",
+ "درمانگاه":"Clinic",
+ "تماس":"Contact",
+ "دریافت نوبت":"Book appointment",
+ "ویزیت آنلاین":"Online visit",
+ "دکتر حسین ذوالفقاری":"Dr. Hossein Zolfaghari",
+ "صفحه اصلی":"Home",
+ "خدمات تخصصی":"Services",
+ "برنامه درمانگاه":"Schedule",
+ "ارتباط با ما":"Contact",
+ "جراح و متخصص کلیه و مجاری ادراری - تناسلی و ناباروری":"Surgeon & Specialist: Kidney, Urogenital Tract and Infertility",
+ "ارائه خدمات تشخیصی، درمانی و جراحی در بیماری‌های دستگاه ادراری و تناسلی، با رویکرد علمی و مبتنی بر دانش روز پزشکی.":"Evidence-based diagnosis, treatment and surgery for diseases of the urinary and reproductive systems.",
+ "عضو هیأت علمی و مدرس دانشگاه علوم پزشکی اراک":"Faculty member and lecturer, Arak University of Medical Sciences",
+ "بورد تخصصی ارولوژی از دانشگاه شهید بهشتی تهران (قطب ارولوژی)":"Urology board certification, Shahid Beheshti University, Tehran",
+ "تصویر پیدا نشد.":"Photo not found.",
+ "لطفاً فایل doctor.png را کنار index.html قرار دهید.":"Place doctor.png next to index.html.",
+ "خدمات تشخیصی، درمانی و جراحی اورولوژی":"Diagnostic, medical and surgical urology",
+ "جراحی سنگ کلیه (PCNL)":"Kidney stone surgery (PCNL)",
+ "درمان سنگ‌های کلیه با روش جراحی از راه پوست و تکنیک‌های اندویورولوژی.":"Percutaneous and endourological treatment of kidney stones.",
+ "جراحی سنگ حالب (TUL)":"Ureteral stone surgery (TUL)",
+ "درمان آندوسکوپیک سنگ‌های حالب با روش یورتروسکوپی و لیزر.":"Endoscopic treatment of ureteral stones with ureteroscopy and laser.",
+ "بیماری‌های پروستات":"Prostate diseases",
+ "بررسی و درمان بزرگی خوش‌خیم پروستات و مشکلات ادراری مردان.":"Care for benign prostatic enlargement and male urinary problems.",
+ "ناباروری مردان":"Male infertility",
+ "ارزیابی و درمان اختلالات باروری و مشکلات مرتبط با کیفیت اسپرم.":"Evaluation and treatment of fertility and sperm quality problems.",
+ "واریکوسل":"Varicocele",
+ "تشخیص و درمان واریکوسل و بررسی تأثیر آن بر باروری مردان.":"Diagnosis and treatment of varicocele and its effect on fertility.",
+ "بیماری‌های کلیه و مجاری ادراری":"Kidney and urinary tract diseases",
+ "ارزیابی و درمان بیماری‌های کلیه، مثانه، حالب و مجرای ادرار.":"Care for kidney, bladder, ureter and urethral conditions.",
+ "اختلالات جنسی مردان":"Male sexual dysfunction",
+ "ارزیابی و درمان مشکلات سلامت و عملکرد جنسی مردان.":"Evaluation and treatment of male sexual health problems.",
+ "تومورهای دستگاه ادراری":"Urologic tumors",
+ "بررسی و پیگیری بیماری‌های تومورال کلیه، مثانه و پروستات.":"Assessment and follow-up of kidney, bladder and prostate tumors.",
+ "بیماری‌های دستگاه تناسلی":"Genital diseases",
+ "تشخیص و درمان بیماری‌های دستگاه تناسلی مردان.":"Diagnosis and treatment of male genital conditions.",
+ "برنامه هفتگی بیمارستان و درمانگاه در اراک":"Weekly hospital and clinic timetable in Arak",
+ "شنبه":"Saturday",
+ "یکشنبه":"Sunday",
+ "دوشنبه":"Monday",
+ "سه‌شنبه":"Tuesday",
+ "☀ صبح":"☀ Morning",
+ "☾ عصر":"☾ Afternoon",
+ "بیمارستان ولیعصر":"Vali-e-Asr Hospital",
+ "درمانگاه امام رضا":"Imam Reza Clinic",
+ "بیمارستان امیرالمؤمنین":"Amir al-Momenin Hospital",
+ "برنامه‌ای ثبت نشده":"No session listed",
+ "برای هماهنگی مراجعه و اطمینان از برنامه درمانگاه، لطفاً از طریق واتس‌اپ تماس بگیرید.":"Please confirm the schedule on WhatsApp before visiting.",
+ "ارتباط و نوبت‌دهی":"Contact and appointments",
+ "برای هماهنگی و دریافت اطلاعات بیشتر با ما در ارتباط باشید.":"Get in touch for appointments and more information.",
+ "تماس تلفنی":"Phone",
+ "۰۹۰۲۴۶۶۹۳۴۴":"+98 902 466 9344",
+ "واتس‌اپ":"WhatsApp",
+ "ارسال پیام و هماهنگی نوبت":"Send a message to book",
+ "اینستاگرام":"Instagram",
+ "© تمامی حقوق این وب‌سایت متعلق به دکتر حسین ذوالفقاری است.":"© All rights reserved, Dr. Hossein Zolfaghari."
+};
+
+const nodes=[];
+const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+
+while(walker.nextNode()){
+ const node=walker.currentNode;
+ const key=node.nodeValue.trim();
+ if(EN[key])nodes.push([node,key]);
+}
+
+const langButton=document.getElementById('lang');
+const faTitle=document.title;
+const portrait=document.querySelector('.portrait');
+const faAlt=portrait.alt;
+
+function setLang(lang){
+ const english=lang==='en';
+
+ document.documentElement.lang=lang;
+ document.documentElement.dir=english?'ltr':'rtl';
+
+ nodes.forEach(([node,key])=>{
+  node.nodeValue=english?EN[key]:key;
+ });
+
+ document.title=english
+  ?'Dr. Hossein Zolfaghari | Urologist in Arak'
+  :faTitle;
+
+ portrait.alt=english
+  ?'Portrait of Dr. Hossein Zolfaghari'
+  :faAlt;
+
+ langButton.textContent=english?'فا':'EN';
+
+ try{
+  localStorage.setItem('lang',lang);
+ }catch(e){}
+}
+
+langButton.onclick=()=>{
+ setLang(document.documentElement.lang==='en'?'fa':'en');
+};
+
+document.querySelectorAll('nav a').forEach(a=>{
+ a.onclick=()=>document.querySelector('nav').classList.remove('open');
+});
+
+let savedLanguage;
+try{
+ savedLanguage=localStorage.getItem('lang');
+}catch(e){}
+
+if(savedLanguage==='en'||location.hash==='#en'){
+ setLang('en');
 }
 </script>
-<script>
-const EN={"خانه": "Home", "خدمات": "Services", "نوبت": "Book", "درمانگاه": "Clinic", "تماس": "Contact", "دریافت نوبت": "Book appointment", "ویزیت آنلاین": "Online visit", "دکتر حسین ذوالفقاری": "Dr. Hossein Zolfaghari", "صفحه اصلی": "Home", "خدمات تخصصی": "Services", "برنامه درمانگاه": "Schedule", "ارتباط با ما": "Contact", "جراح و متخصص کلیه و مجاری ادراری - تناسلی و ناباروری": "Surgeon & Specialist: Kidney, Urogenital Tract and Infertility", "ارائه خدمات تشخیصی، درمانی و جراحی در بیماری‌های دستگاه ادراری و تناسلی، با رویکرد علمی و مبتنی بر دانش روز پزشکی.": "Evidence-based diagnosis, treatment and surgery for diseases of the urinary and reproductive systems.", "عضو هیأت علمی و مدرس دانشگاه علوم پزشکی اراک": "Faculty member and lecturer, Arak University of Medical Sciences", "بورد تخصصی ارولوژی از دانشگاه شهید بهشتی تهران (قطب ارولوژی)": "Urology board certification, Shahid Beheshti University, Tehran (a leading urology center)", "ارتباط از طریق واتس‌اپ": "Message on WhatsApp", "مشاهده برنامه درمانگاه": "View schedule", "تصویر پیدا نشد.": "Photo not found.", "لطفاً فایل doctor.png را کنار index.html قرار دهید.": "Place doctor.png next to index.html.", "خدمات تشخیصی، درمانی و جراحی اورولوژی": "Diagnostic, medical and surgical urology", "جراحی سنگ کلیه (PCNL)": "Kidney stone surgery (PCNL)", "درمان سنگ‌های کلیه با روش جراحی از راه پوست و تکنیک‌های اندویورولوژی.": "Percutaneous and endourological treatment of kidney stones.", "جراحی سنگ حالب (TUL)": "Ureteral stone surgery (TUL)", "درمان آندوسکوپیک سنگ‌های حالب با روش یورتروسکوپی و لیزر.": "Endoscopic treatment of ureteral stones with ureteroscopy and laser.", "بیماری‌های پروستات": "Prostate diseases", "بررسی و درمان بزرگی خوش‌خیم پروستات و مشکلات ادراری مردان.": "Care for benign prostatic enlargement and male urinary problems.", "ناباروری مردان": "Male infertility", "ارزیابی و درمان اختلالات باروری و مشکلات مرتبط با کیفیت اسپرم.": "Evaluation and treatment of fertility and sperm quality problems.", "واریکوسل": "Varicocele", "تشخیص و درمان واریکوسل و بررسی تأثیر آن بر باروری مردان.": "Diagnosis and treatment of varicocele and its effect on fertility.", "بیماری‌های کلیه و مجاری ادراری": "Kidney and urinary tract diseases", "ارزیابی و درمان بیماری‌های کلیه، مثانه، حالب و مجرای ادرار.": "Care for kidney, bladder, ureter and urethral conditions.", "اختلالات جنسی مردان": "Male sexual dysfunction", "ارزیابی و درمان مشکلات سلامت و عملکرد جنسی مردان.": "Evaluation and treatment of male sexual health problems.", "تومورهای دستگاه ادراری": "Urologic tumors", "بررسی و پیگیری بیماری‌های تومورال کلیه، مثانه و پروستات.": "Assessment and follow-up of kidney, bladder and prostate tumors.", "بیماری‌های دستگاه تناسلی": "Genital diseases", "تشخیص و درمان بیماری‌های دستگاه تناسلی مردان.": "Diagnosis and treatment of male genital conditions.", "برنامه هفتگی بیمارستان و درمانگاه در اراک": "Weekly hospital and clinic timetable in Arak", "شنبه": "Saturday", "یکشنبه": "Sunday", "دوشنبه": "Monday", "سه‌شنبه": "Tuesday", "☀ صبح": "☀ Morning", "☾ عصر": "☾ Afternoon", "بیمارستان ولیعصر": "Vali-e-Asr Hospital", "درمانگاه امام رضا": "Imam Reza Clinic", "بیمارستان امیرالمؤمنین": "Amir al-Momenin Hospital", "برنامه‌ای ثبت نشده": "No session listed", "برای هماهنگی مراجعه و اطمینان از برنامه درمانگاه، لطفاً از طریق واتس‌اپ تماس بگیرید.": "Please confirm the schedule on WhatsApp before visiting.", "ارتباط و نوبت‌دهی": "Contact and appointments", "برای هماهنگی و دریافت اطلاعات بیشتر با ما در ارتباط باشید.": "Get in touch for appointments and more information.", "تماس تلفنی": "Phone", "۰۹۰۲۴۶۶۹۳۴۴": "+98 902 466 9344", "واتس‌اپ": "WhatsApp", "ارسال پیام و هماهنگی نوبت": "Send a message to book", "اینستاگرام": "Instagram", "© تمامی حقوق این وب‌سایت متعلق به دکتر حسین ذوالفقاری است.": "© All rights reserved, Dr. Hossein Zolfaghari."};
-const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-while(w.nextNode()){const n=w.currentNode,k=n.nodeValue.trim();if(EN[k])nodes.push([n,k])}
-const btn=document.getElementById('lang'),faTitle=document.title,img=document.querySelector('.portrait'),faAlt=img.alt;
-function setLang(l){
- const en=l==='en';
- document.documentElement.lang=l;document.documentElement.dir=en?'ltr':'rtl';
- nodes.forEach(([n,k])=>n.nodeValue=en?EN[k]:k);
- document.title=en?'Dr. Hossein Zolfaghari | Urologist in Arak':faTitle;
- img.alt=en?'Portrait of Dr. Hossein Zolfaghari':faAlt;
- btn.textContent=en?'فا':'EN';
- try{localStorage.setItem('lang',l)}catch(e){}
-}
-btn.onclick=()=>setLang(document.documentElement.lang==='en'?'fa':'en');
-document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>document.querySelector('nav').classList.remove('open'));
-let saved;try{saved=localStorage.getItem('lang')}catch(e){}
-if(saved==='en'||location.hash==='#en')setLang('en');
-</script>
+
 </body>
 </html>
