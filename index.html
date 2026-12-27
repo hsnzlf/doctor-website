@@ -180,6 +180,44 @@ body.app{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 .s-wa{background:#25d366}
 .s-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
 @media(max-width:620px){.app .actions .social,.app .actions .btn-outline{grid-column:1/-1;justify-content:center}}
+
+/* Requested refinements: continuous page scrolling and responsive section navigation */
+html{scroll-padding-top:82px}
+main>section{scroll-margin-top:82px}
+.hero-info{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:22px}
+.hero-info span{display:block;padding:0;border:0;border-radius:0;background:none!important;backdrop-filter:none;color:#8fe5ee!important;font-size:17px;font-weight:600;line-height:2}
+.hero-social{margin-top:20px}
+.hero-social a{display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border-radius:14px;color:#fff;font-size:14px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.2);transition:.2s}
+.hero-social a:hover{transform:translateY(-3px)}
+.hero-social i{font-size:23px}
+.tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tab{min-width:0}
+.tab b{font-size:10px;white-space:nowrap}
+.tab-online{background:rgba(120,219,232,.16);color:#a7f0f5}
+.tab-book{background:var(--gold);color:#1d1606}
+.tab.main{background:transparent}
+.bar{display:none!important}
+body{padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}
+.app main>section:not(.active){display:block}
+.app main>section.active{animation:none}
+.app .bar,.app .whatsapp-float,.app header nav,.app .menu-btn{display:initial}
+@media(max-width:850px){
+ .hero-info{align-items:center}
+}
+@media(max-width:620px){
+ body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+ .hero{min-height:auto;padding:100px 0 42px}
+ .hero-info{align-items:center;margin-top:17px}
+ .hero-info span{font-size:15px;line-height:1.9}
+ .hero-social{margin-top:14px}
+ .hero-social a{padding:8px 13px}
+ .tabs{left:7px;right:7px;bottom:calc(7px + env(safe-area-inset-bottom,0px));gap:2px;padding:6px 4px}
+ .tab{padding:7px 1px}
+ .tab i{font-size:17px}
+ .tab b{font-size:9px}
+ .app .actions{display:none}
+}
+
 </style>
 <link rel="canonical" href="https://drhosseinzolfaghari.com/">
 <meta property="og:title" content="دکتر حسین ذوالفقاری | متخصص ارولوژی در اراک">
@@ -221,14 +259,10 @@ body.app{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 <span>عضو هیأت علمی و مدرس دانشگاه علوم پزشکی اراک</span>
 <span>بورد تخصصی ارولوژی از دانشگاه شهید بهشتی تهران (قطب ارولوژی)</span>
 </div>
-<div class="actions">
-<a class="btn btn-book" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>دریافت نوبت</a>
-<a class="btn btn-online" href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/" target="_blank" rel="noopener"><i class="fa-solid fa-video" aria-hidden="true"></i>ویزیت آنلاین</a>
-<a class="btn btn-outline" href="#schedule">مشاهده برنامه درمانگاه</a>
-<div class="social">
-<a class="s-wa" href="https://wa.me/989024669344" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-<a class="s-ig" href="https://instagram.com/dr.zolfaghari.urologist" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-</div>
+<div class="hero-social">
+<a class="s-ig" href="https://instagram.com/dr.zolfaghari.urologist" target="_blank" rel="noopener" aria-label="Instagram">
+<i class="fa-brands fa-instagram" aria-hidden="true"></i><span>اینستاگرام</span>
+</a>
 </div>
 </div>
 <div class="portrait-wrap">
@@ -297,12 +331,7 @@ body.app{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 
 <footer>© تمامی حقوق این وب‌سایت متعلق به دکتر حسین ذوالفقاری است.</footer>
 <a class="whatsapp-float" href="https://wa.me/989024669344" target="_blank" aria-label="واتس‌اپ"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-<div class="bar">
-<a class="btn btn-book" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>دریافت نوبت</a>
-<a class="btn btn-online" href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/" target="_blank" rel="noopener"><i class="fa-solid fa-video" aria-hidden="true"></i>ویزیت آنلاین</a>
-<a class="btn btn-outline" href="#schedule">برنامه درمانگاه</a>
-<a class="btn btn-primary btn-wa" href="https://wa.me/989024669344" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>واتس‌اپ</a>
-</div>
+
 <script>
 // لینک نشان یا بلدِ هر مرکز را بین '' بگذارید؛ دکمه فقط وقتی لینک باشد نمایش داده می‌شود
 const MAPS={'بیمارستان ولیعصر':'','درمانگاه امام رضا':'','بیمارستان امیرالمؤمنین':''};
@@ -319,24 +348,33 @@ document.querySelectorAll('.service').forEach(c=>{
  c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}};
 });
 </script>
-<div class="tabs">
-<a class="tab " href="#home"><i class="fa-solid fa-house" aria-hidden="true"></i><b>خانه</b></a>
-<a class="tab " href="#services"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i><b>خدمات</b></a>
-<a class="tab main" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><b>نوبت</b></a>
-<a class="tab " href="#schedule"><i class="fa-solid fa-clock" aria-hidden="true"></i><b>درمانگاه</b></a>
-<a class="tab " href="#contact"><i class="fa-solid fa-phone" aria-hidden="true"></i><b>تماس</b></a>
+<div class="tabs" aria-label="ناوبری اصلی">
+<a class="tab on" href="#home"><i class="fa-solid fa-house" aria-hidden="true"></i><b>خانه</b></a>
+<a class="tab" href="#services"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i><b>خدمات</b></a>
+<a class="tab tab-book" href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-c20237c6-e0d7-3ef3-3fcf-ccc4c58b6153?select=1#booking" target="_blank" rel="noopener"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><b>نوبت</b></a>
+<a class="tab tab-online" href="https://www.paziresh24.com/dr/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-1/" target="_blank" rel="noopener"><i class="fa-solid fa-video" aria-hidden="true"></i><b>ویزیت آنلاین</b></a>
+<a class="tab" href="#schedule"><i class="fa-solid fa-clock" aria-hidden="true"></i><b>درمانگاه</b></a>
+<a class="tab" href="#contact"><i class="fa-solid fa-phone" aria-hidden="true"></i><b>تماس</b></a>
 </div>
 <script>
-document.body.classList.add('app');
-const pages=[...document.querySelectorAll('main>section')];
-function show(){
- const id=pages.some(p=>'#'+p.id===location.hash)?location.hash.slice(1):'home';
- pages.forEach(p=>p.classList.toggle('active',p.id===id));
- document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+id));
- document.querySelector('footer').style.display=id==='contact'?'':'none';
- scrollTo({top:0,behavior:'instant'});
+const pageSections=[...document.querySelectorAll('main>section')];
+const sectionTabs=[...document.querySelectorAll('.tab[href^="#"]')];
+const setActiveSection=id=>{
+ sectionTabs.forEach(tab=>tab.classList.toggle('on',tab.getAttribute('href')==='#'+id));
+};
+const sectionObserver=new IntersectionObserver(entries=>{
+ const visible=entries.filter(entry=>entry.isIntersecting)
+   .sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+ if(visible)setActiveSection(visible.target.id);
+},{rootMargin:'-18% 0px -52% 0px',threshold:[0,.15,.3,.5,.7]});
+pageSections.forEach(section=>sectionObserver.observe(section));
+sectionTabs.forEach(tab=>tab.addEventListener('click',()=>{
+ const target=document.querySelector(tab.getAttribute('href'));
+ if(target)setActiveSection(target.id);
+}));
+if(location.hash && document.querySelector(location.hash)){
+ setTimeout(()=>document.querySelector(location.hash).scrollIntoView({behavior:'smooth'}),100);
 }
-addEventListener('hashchange',show);show();
 </script>
 <script>
 const EN={"خانه": "Home", "خدمات": "Services", "نوبت": "Book", "درمانگاه": "Clinic", "تماس": "Contact", "دریافت نوبت": "Book appointment", "ویزیت آنلاین": "Online visit", "دکتر حسین ذوالفقاری": "Dr. Hossein Zolfaghari", "صفحه اصلی": "Home", "خدمات تخصصی": "Services", "برنامه درمانگاه": "Schedule", "ارتباط با ما": "Contact", "جراح و متخصص کلیه و مجاری ادراری - تناسلی و ناباروری": "Surgeon & Specialist: Kidney, Urogenital Tract and Infertility", "ارائه خدمات تشخیصی، درمانی و جراحی در بیماری‌های دستگاه ادراری و تناسلی، با رویکرد علمی و مبتنی بر دانش روز پزشکی.": "Evidence-based diagnosis, treatment and surgery for diseases of the urinary and reproductive systems.", "عضو هیأت علمی و مدرس دانشگاه علوم پزشکی اراک": "Faculty member and lecturer, Arak University of Medical Sciences", "بورد تخصصی ارولوژی از دانشگاه شهید بهشتی تهران (قطب ارولوژی)": "Urology board certification, Shahid Beheshti University, Tehran (a leading urology center)", "ارتباط از طریق واتس‌اپ": "Message on WhatsApp", "مشاهده برنامه درمانگاه": "View schedule", "تصویر پیدا نشد.": "Photo not found.", "لطفاً فایل doctor.png را کنار index.html قرار دهید.": "Place doctor.png next to index.html.", "خدمات تشخیصی، درمانی و جراحی اورولوژی": "Diagnostic, medical and surgical urology", "جراحی سنگ کلیه (PCNL)": "Kidney stone surgery (PCNL)", "درمان سنگ‌های کلیه با روش جراحی از راه پوست و تکنیک‌های اندویورولوژی.": "Percutaneous and endourological treatment of kidney stones.", "جراحی سنگ حالب (TUL)": "Ureteral stone surgery (TUL)", "درمان آندوسکوپیک سنگ‌های حالب با روش یورتروسکوپی و لیزر.": "Endoscopic treatment of ureteral stones with ureteroscopy and laser.", "بیماری‌های پروستات": "Prostate diseases", "بررسی و درمان بزرگی خوش‌خیم پروستات و مشکلات ادراری مردان.": "Care for benign prostatic enlargement and male urinary problems.", "ناباروری مردان": "Male infertility", "ارزیابی و درمان اختلالات باروری و مشکلات مرتبط با کیفیت اسپرم.": "Evaluation and treatment of fertility and sperm quality problems.", "واریکوسل": "Varicocele", "تشخیص و درمان واریکوسل و بررسی تأثیر آن بر باروری مردان.": "Diagnosis and treatment of varicocele and its effect on fertility.", "بیماری‌های کلیه و مجاری ادراری": "Kidney and urinary tract diseases", "ارزیابی و درمان بیماری‌های کلیه، مثانه، حالب و مجرای ادرار.": "Care for kidney, bladder, ureter and urethral conditions.", "اختلالات جنسی مردان": "Male sexual dysfunction", "ارزیابی و درمان مشکلات سلامت و عملکرد جنسی مردان.": "Evaluation and treatment of male sexual health problems.", "تومورهای دستگاه ادراری": "Urologic tumors", "بررسی و پیگیری بیماری‌های تومورال کلیه، مثانه و پروستات.": "Assessment and follow-up of kidney, bladder and prostate tumors.", "بیماری‌های دستگاه تناسلی": "Genital diseases", "تشخیص و درمان بیماری‌های دستگاه تناسلی مردان.": "Diagnosis and treatment of male genital conditions.", "برنامه هفتگی بیمارستان و درمانگاه در اراک": "Weekly hospital and clinic timetable in Arak", "شنبه": "Saturday", "یکشنبه": "Sunday", "دوشنبه": "Monday", "سه‌شنبه": "Tuesday", "☀ صبح": "☀ Morning", "☾ عصر": "☾ Afternoon", "بیمارستان ولیعصر": "Vali-e-Asr Hospital", "درمانگاه امام رضا": "Imam Reza Clinic", "بیمارستان امیرالمؤمنین": "Amir al-Momenin Hospital", "برنامه‌ای ثبت نشده": "No session listed", "برای هماهنگی مراجعه و اطمینان از برنامه درمانگاه، لطفاً از طریق واتس‌اپ تماس بگیرید.": "Please confirm the schedule on WhatsApp before visiting.", "ارتباط و نوبت‌دهی": "Contact and appointments", "برای هماهنگی و دریافت اطلاعات بیشتر با ما در ارتباط باشید.": "Get in touch for appointments and more information.", "تماس تلفنی": "Phone", "۰۹۰۲۴۶۶۹۳۴۴": "+98 902 466 9344", "واتس‌اپ": "WhatsApp", "ارسال پیام و هماهنگی نوبت": "Send a message to book", "اینستاگرام": "Instagram", "© تمامی حقوق این وب‌سایت متعلق به دکتر حسین ذوالفقاری است.": "© All rights reserved, Dr. Hossein Zolfaghari."};
