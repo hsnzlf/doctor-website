@@ -354,45 +354,13 @@ section:not(.hero){
  transition:.25s;
 }
 .day-card:hover{transform:translateY(-4px)}
-
-/* عنوان روز و لینک نوبت‌دهی کنار هم */
-.day-heading{
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:8px;
+.day-card h3{
+ color:var(--cyan);
+ font-size:19px;
  padding-bottom:11px;
  border-bottom:1px solid rgba(255,255,255,.25);
  margin-bottom:12px;
 }
-.day-card h3{
- color:var(--cyan);
- font-size:19px;
- padding:0;
- border:0;
- margin:0;
- white-space:nowrap;
-}
-.day-booking{
- display:inline-flex;
- align-items:center;
- gap:5px;
- color:var(--gold);
- font-size:11px;
- font-weight:600;
- white-space:nowrap;
- padding:4px 9px;
- border:1px solid rgba(216,189,131,.55);
- border-radius:14px;
- transition:.2s;
-}
-.day-booking:hover{
- background:var(--gold);
- color:#1d1606;
- transform:translateY(-2px);
-}
-.day-booking i{font-size:11px}
-
 .shift{margin:13px 0}
 .shift-label{font-size:11px;color:var(--gold)}
 .shift-place{font-size:14px;font-weight:600}
@@ -412,12 +380,12 @@ html[lang=en] .map::after{content:"Directions"}
  border:2px solid var(--gold);
  background:rgba(216,189,131,.16);
 }
-.today .day-heading h3::after{
+.today h3::after{
  content:" · امروز";
  font-size:12px;
  color:var(--gold);
 }
-html[lang=en] .today .day-heading h3::after{content:" · Today"}
+html[lang=en] .today h3::after{content:" · Today"}
 
 /* CONTACT */
 #contact{
@@ -497,7 +465,7 @@ footer{
  max-width:520px;
  margin:auto;
  display:grid;
- grid-template-columns:repeat(5,minmax(0,1fr));
+ grid-template-columns:repeat(6,minmax(0,1fr));
  gap:2px;
  padding:7px;
  border-radius:34px;
@@ -734,6 +702,7 @@ html[lang=en] .doctor-name{
 جراح و متخصص کلیه و مجاری ادراری - تناسلی و ناباروری
 </div>
 
+
 <div class="hero-info">
 <span>عضو هیأت علمی و مدرس دانشگاه علوم پزشکی اراک</span>
 <span>بورد تخصصی ارولوژی از دانشگاه شهید بهشتی تهران (قطب ارولوژی)</span>
@@ -852,15 +821,7 @@ html[lang=en] .doctor-name{
 <div class="schedule-grid">
 
 <div class="day-card glass">
-<div class="day-heading">
 <h3>شنبه</h3>
-<a class="day-booking"
- href="https://www.doctorkhaneh.com/doctors?q=حسین+ذوالفقاری&utm_source=chatgpt.com"
- target="_blank" rel="noopener">
-<i class="fa-solid fa-calendar-check"></i>
-دریافت نوبت
-</a>
-</div>
 <div class="shift">
 <div class="shift-label">☀ صبح</div>
 <div class="shift-place">بیمارستان ولیعصر</div>
@@ -872,15 +833,7 @@ html[lang=en] .doctor-name{
 </div>
 
 <div class="day-card glass">
-<div class="day-heading">
 <h3>یکشنبه</h3>
-<a class="day-booking"
- href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-bb025f30-cb26-b2c6-ac94-aeb93ac37205"
- target="_blank" rel="noopener">
-<i class="fa-solid fa-calendar-check"></i>
-دریافت نوبت
-</a>
-</div>
 <div class="shift">
 <div class="shift-label">☀ صبح</div>
 <div class="empty">برنامه‌ای ثبت نشده</div>
@@ -892,15 +845,7 @@ html[lang=en] .doctor-name{
 </div>
 
 <div class="day-card glass">
-<div class="day-heading">
 <h3>دوشنبه</h3>
-<a class="day-booking"
- href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-bb025f30-cb26-b2c6-ac94-aeb93ac37205"
- target="_blank" rel="noopener">
-<i class="fa-solid fa-calendar-check"></i>
-دریافت نوبت
-</a>
-</div>
 <div class="shift">
 <div class="shift-label">☀ صبح</div>
 <div class="shift-place">بیمارستان امیرالمؤمنین</div>
@@ -912,15 +857,7 @@ html[lang=en] .doctor-name{
 </div>
 
 <div class="day-card glass">
-<div class="day-heading">
 <h3>سه‌شنبه</h3>
-<a class="day-booking"
- href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-bb025f30-cb26-b2c6-ac94-aeb93ac37205"
- target="_blank" rel="noopener">
-<i class="fa-solid fa-calendar-check"></i>
-دریافت نوبت
-</a>
-</div>
 <div class="shift">
 <div class="shift-label">☀ صبح</div>
 <div class="shift-place">بیمارستان امیرالمؤمنین</div>
@@ -953,7 +890,7 @@ html[lang=en] .doctor-name{
 <div class="book-row">
 
 <a class="btn btn-book"
- href="https://www.doctorkhaneh.com/doctors/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C-bb025f30-cb26-b2c6-ac94-aeb93ac37205"
+ href="https://www.doctorkhaneh.com/doctors?q=%D8%AD%D8%B3%DB%8C%D9%86%20%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C"
  target="_blank" rel="noopener">
 <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
 دریافت نوبت
@@ -1026,8 +963,9 @@ html[lang=en] .doctor-name{
 <b>خدمات</b>
 </a>
 
-<!-- دکمه نوبت به برنامه هفتگی هدایت می‌شود -->
-<a class="tab tab-book" href="#schedule">
+<a class="tab tab-book"
+ href="https://www.doctorkhaneh.com/doctors?q=%D8%AD%D8%B3%DB%8C%D9%86%20%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C"
+ target="_blank" rel="noopener">
 <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
 <b>نوبت</b>
 </a>
@@ -1037,6 +975,11 @@ html[lang=en] .doctor-name{
  target="_blank" rel="noopener">
 <i class="fa-solid fa-video" aria-hidden="true"></i>
 <b>ویزیت آنلاین</b>
+</a>
+
+<a class="tab" href="#schedule">
+<i class="fa-solid fa-clock" aria-hidden="true"></i>
+<b>درمانگاه</b>
 </a>
 
 <a class="tab" href="#contact">
